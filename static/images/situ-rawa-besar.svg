@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Ilustrasi Situ Rawa Besar Pancoran Mas Depok">
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#255447"/>
+      <stop offset="100%" stop-color="#112a23"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="#183d34"/>
+  <circle cx="170" cy="120" r="42" fill="#c9a96a" opacity="0.85"/>
+  <path d="M0 250 Q180 200 380 245 T800 230 L800 290 L0 290 Z" fill="#2d6352"/>
+  <rect x="0" y="275" width="800" height="245" fill="url(#water)"/>
+  <!-- Ripples -->
+  <g stroke="#c9a96a" stroke-width="2" opacity="0.45" fill="none">
+    <path d="M120 330 Q220 322 320 330"/>
+    <path d="M410 365 Q530 356 650 365"/>
+    <path d="M190 410 Q320 402 450 410"/>
+  </g>
+  <!-- Trees -->
+  <g fill="#f5f4ef" opacity="0.9">
+    <circle cx="580" cy="215" r="36" fill="#3a7560"/>
+    <circle cx="625" cy="225" r="28" fill="#4c8c74"/>
+    <circle cx="110" cy="225" r="30" fill="#3a7560"/>
+  </g>
+  <text x="48" y="480" fill="#f5f4ef" font-family="Georgia, serif" font-size="22" letter-spacing="1">Situ Rawa Besar · Pancoran Mas, Depok</text>
+</svg>

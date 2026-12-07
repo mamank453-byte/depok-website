@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Ilustrasi Sirup Belimbing Khas UMKM Depok">
+  <rect width="800" height="520" fill="#f5f4ef"/>
+  <rect x="0" y="360" width="800" height="160" fill="#183d34"/>
+  <!-- Bottle -->
+  <g transform="translate(320,90)">
+    <rect x="52" y="0" width="56" height="24" rx="4" fill="#c9a96a"/>
+    <path d="M58 24 L102 24 L118 95 L118 270 Q118 286 102 286 L58 286 Q42 286 42 270 L42 95 Z" fill="#d9a441"/>
+    <rect x="50" y="130" width="60" height="90" fill="#fff"/>
+    <text x="80" y="168" text-anchor="middle" fill="#183d34" font-family="Georgia, serif" font-size="14" font-weight="bold">SIRUP</text>
+    <text x="80" y="188" text-anchor="middle" fill="#9b7b43" font-family="Arial, sans-serif" font-size="10" letter-spacing="1">BELIMBING</text>
+    <text x="80" y="205" text-anchor="middle" fill="#68736e" font-family="Arial, sans-serif" font-size="9">DEPOK</text>
+  </g>
+  <!-- Starfruit garnish -->
+  <polygon points="510,275 524,305 556,308 531,329 538,360 510,342 482,360 489,329 464,308 496,305" fill="#c9a96a" stroke="#183d34" stroke-width="3"/>
+  <text x="48" y="455" fill="#f5f4ef" font-family="Georgia, serif" font-size="22" letter-spacing="1">Sirup Belimbing Dewa · Produk UMKM Depok</text>
+</svg>
